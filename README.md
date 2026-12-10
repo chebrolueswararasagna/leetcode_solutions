@@ -33,9 +33,18 @@ My LeetCode problem solutions using Python for placement preparation
 ## String
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 ## String Matching
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
