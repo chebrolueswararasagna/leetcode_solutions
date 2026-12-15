@@ -14,6 +14,7 @@ My LeetCode problem solutions using Python for placement preparation
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -53,5 +54,14 @@ My LeetCode problem solutions using Python for placement preparation
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
