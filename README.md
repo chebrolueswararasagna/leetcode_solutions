@@ -19,6 +19,7 @@ My LeetCode problem solutions using Python for placement preparation
 | [2256-minimum-average-difference](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -47,6 +48,7 @@ My LeetCode problem solutions using Python for placement preparation
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
