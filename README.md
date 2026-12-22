@@ -33,6 +33,7 @@ My LeetCode problem solutions using Python for placement preparation
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
@@ -44,6 +45,7 @@ My LeetCode problem solutions using Python for placement preparation
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
 |  |
 | ------- |
@@ -59,6 +61,7 @@ My LeetCode problem solutions using Python for placement preparation
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Matrix
 |  |
 | ------- |
@@ -88,4 +91,12 @@ My LeetCode problem solutions using Python for placement preparation
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
