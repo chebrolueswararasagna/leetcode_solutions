@@ -104,4 +104,8 @@ My LeetCode problem solutions using Python for placement preparation
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
