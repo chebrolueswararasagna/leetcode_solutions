@@ -16,6 +16,7 @@ My LeetCode problem solutions using Python for placement preparation
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2256-minimum-average-difference) |
@@ -33,6 +34,7 @@ My LeetCode problem solutions using Python for placement preparation
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
@@ -46,6 +48,7 @@ My LeetCode problem solutions using Python for placement preparation
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
@@ -103,6 +106,7 @@ My LeetCode problem solutions using Python for placement preparation
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chebrolueswararasagna/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Graph Theory
 |  |
