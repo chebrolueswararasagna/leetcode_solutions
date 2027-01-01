@@ -5,34 +5,32 @@ class Solution:
 
         diff = [0] * (n + 1)
 
-        # Mark existing bulb coverage
-        for i, v in enumerate(lights):
-            if v > 0:
-                left = max(0, i - v)
-                right = min(n - 1, i + v)
+        # Step 1: Mark bulb coverage using difference array
+        for i in range(n):
+            if lights[i] > 0:
+                left = max(0, i - lights[i])
+                right = min(n - 1, i + lights[i])
 
                 diff[left] += 1
                 diff[right + 1] -= 1
 
-        count = 0
-        active = 0
-        add_right = -1
+        # Step 2: Find visible positions
+        visible = [False] * n
+        coverage = 0
 
         for i in range(n):
-            active += diff[i]
+            coverage += diff[i]
+            visible[i] = coverage > 0
 
-            # Already covered by an additional bulb
-            if i <= add_right:
-                continue
+        # Step 3: Install minimum additional bulbs
+        ans = 0
+        i = 0
 
-            # Already covered by an existing bulb
-            if active > 0:
-                continue
+        while i < n:
+            if visible[i]:
+                i += 1
+            else:
+                ans += 1
+                i += 3
 
-            # Install an additional bulb
-            count += 1
-            pos = min(i + 1, n - 1)
-
-            add_right = min(n - 1, pos + 1)
-
-        return count
+        return ans
